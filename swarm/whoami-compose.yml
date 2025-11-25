@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  whoami:
+    image: traefik/whoami
+    networks:
+      - traefik-public
+    deploy:
+      labels:
+        - "traefik.enable=true"
+        - "traefik.http.routers.whoami.rule=Host(`whoami.localhost`)"
+        - "traefik.http.routers.whoami.entrypoints=whoami"
+        - "traefik.http.services.whoami.loadbalancer.server.port=80"
+
+networks:
+  traefik-public:
+    external: true
