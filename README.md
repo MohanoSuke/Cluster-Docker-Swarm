@@ -100,6 +100,7 @@ docker stack deploy -c wordpress-compose.yml wordpress
 docker stack deploy -c whoami-compose.yml whoami
 docker stack deploy -c nginx-compose.yml nginx
 ```
+---
 
 ## 📁 Structure du Projet
 ```bash
