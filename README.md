@@ -101,7 +101,8 @@ docker stack deploy -c whoami-compose.yml whoami
 docker stack deploy -c nginx-compose.yml nginx
 ```
 
-📁 Structure du Projet
+## 📁 Structure du Projet
+
 swarm/
 ├── docker-compose.yml          # Stack Infra (Traefik, Portainer, Socket Proxy)
 ├── wordpress-compose.yml       # Stack Applicative (WordPress)
